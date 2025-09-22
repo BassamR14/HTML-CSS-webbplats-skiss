@@ -10,7 +10,7 @@ body {
   display: flex;
   background-color: grey;
   justify-content: space-around;
-  width: 1460px;
+  width: 1420px;
   margin: 0 20px;
   padding: 20px;
 }
